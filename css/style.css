@@ -15,7 +15,7 @@
 		 url('../fonts/leckerlione/leckerlione-regular-webfont.ttf') format('truetype'),
 		 url('../fonts/leckerlione/leckerlione-regular-webfont.svg#leckerli_oneregular') format('svg');
 }
-
+h1 {color: yellow} /*modificacion*/
 body {
 	background: #fff;
 	font-family: Arial, Helvetica, sans-serif;
